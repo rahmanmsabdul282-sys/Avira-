@@ -1,2 +1,4 @@
-# Avira-
-Just a time-pass project until my vacations..........
+# Avira
+
+# This is just a open-source project..
+@copyright - 2026
